@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.vscode/
+.pytest_cache/
+dataset/
+notebooks/
+results/
+.ipynb_checkpoints/
+cs451-ai/
+venv/
+.env

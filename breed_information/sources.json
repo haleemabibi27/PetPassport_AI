@@ -1,0 +1,61 @@
+
+{
+  "sources": [
+    {
+      "id": "CFA_BREEDS",
+      "name": "The Cat Fanciers' Association",
+      "url": "https://cfa.org/breeds/",
+      "covers": "General breed characteristics, appearance, coat, and personality",
+      "type": "Breed reference"
+    },
+    {
+      "id": "CORNELL_HCM",
+      "name": "Cornell Feline Health Center - Hypertrophic Cardiomyopathy",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hypertrophic-cardiomyopathy",
+      "covers": "Feline hypertrophic cardiomyopathy and breeds with increased prevalence",
+      "type": "Veterinary reference"
+    },
+    {
+      "id": "CORNELL_PKD",
+      "name": "Cornell Feline Health Center - Polycystic Kidney Disease",
+      "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/polycystic-kidney-disease",
+      "covers": "Polycystic kidney disease, especially in Persian cats",
+      "type": "Veterinary reference"
+    },
+    {
+      "id": "UC_DAVIS_HCM",
+      "name": "UC Davis - Hypertrophic Cardiomyopathy",
+      "url": "https://healthtopics.vetmed.ucdavis.edu/health-topics/hypertrophic-cardiomyopathy",
+      "covers": "Feline HCM, breeds with increased risk, and genetic testing information",
+      "type": "Veterinary reference"
+    },
+
+    {
+    "id": "VCA_GROOMING",
+    "name": "VCA Animal Hospitals - Grooming and Coat Care for Your Cat",
+    "url": "https://vcahospitals.com/greenback/know-your-pet/grooming-and-coat-care-for-your-cat",
+    "covers": "Cat coat types, grooming needs, coat maintenance, and tangles",
+    "type": "Veterinary reference"
+    },
+
+    {
+    "id": "MISSOURI_CAT_GENETICS",
+    "name": "University of Missouri - Feline Genetics and Comparative Medicine Laboratory",
+    "url": "https://cvm.missouri.edu/research/feline-genetics-and-comparative-medicine-laboratory/what-breeds-need-what-genetic-tests/"
+    },
+
+    {
+    "id": "MAINE_COON_HIP_DYSPLASIA",
+    "name": "Veterinary Research - Hip Dysplasia in Maine Coon Cats",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11129213/"
+    },
+    {
+    "id": "UC_DAVIS_SMA",
+    "name": "UC Davis Veterinary Genetics Laboratory - Maine Coon Spinal Muscular Atrophy",
+    "url": "https://vgl.ucdavis.edu/test/maine-coon-sma"
+    }
+
+
+
+  ]
+}

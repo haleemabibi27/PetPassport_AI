@@ -1,0 +1,131 @@
+
+{
+  "Abyssinian": {
+    "origin": "The Abyssinian is an old cat breed. Its exact origin is uncertain, although it is often associated with regions around the Indian Ocean and Southeast Asia.",
+    "appearance": "A medium-sized, muscular cat with a short coat. Its fur has a ticked pattern, meaning each hair has several bands of color. Common colors include ruddy, red, blue, and fawn.",
+    "personality": "Abyssinians are active, curious, intelligent, and playful. They enjoy exploring and interacting with people.",
+    "grooming": "Their short coat needs minimal grooming. Weekly brushing is usually enough.",
+    "care": "Provide climbing spaces, interactive toys, regular playtime, balanced food, and fresh water.",
+    "health_considerations": "Abyssinians may inherit certain conditions affecting vision, as well as pyruvate kinase deficiency, which affects red blood cells. Genetic screening can help identify these inherited risks.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Bengal": {
+    "origin": "The Bengal breed was developed by crossing domestic cats with the Asian leopard cat. The modern breed was developed in the United States.",
+    "appearance": "Bengals have a muscular body and a short, soft coat with distinctive spots or marbled patterns. Their appearance resembles that of a wild cat.",
+    "personality": "Bengals are energetic, intelligent, curious, and playful. They often enjoy climbing, exploring, and interactive activities.",
+    "grooming": "Their short coat requires little grooming. Weekly brushing can help remove loose hair.",
+    "care": "Bengals need plenty of exercise, climbing areas, puzzle toys, and daily interaction. Provide a balanced diet and fresh water.",
+    "health_considerations": "Bengals may inherit certain conditions affecting vision, pyruvate kinase deficiency, and Ehlers-Danlos syndrome, which affects connective tissue. Appropriate genetic screening can help identify some inherited risks.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Birman": {
+    "origin": "The Birman is a long-haired cat breed associated with Myanmar. The modern breed was developed in France.",
+    "appearance": "Birmans have a medium-to-large body, blue eyes, a silky semi-long coat, darker color points, and distinctive white paws.",
+    "personality": "Birmans are generally gentle, affectionate, social, and calm. They often enjoy spending time with their families.",
+    "grooming": "Their silky coat should be brushed several times a week to prevent tangles and maintain its condition.",
+    "care": "Provide companionship, interactive play, balanced food, fresh water, and regular veterinary checkups.",
+    "health_considerations": "An inherited condition called hypotrichosis has been reported in Birmans. It affects hair growth and can be associated with other health problems. Responsible breeding and veterinary care are important.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Bombay": {
+    "origin": "The Bombay breed was developed in the United States by crossing sable Burmese cats with black American Shorthairs.",
+    "appearance": "Bombay cats have a shiny, short black coat, copper or golden eyes, and a muscular body. They are sometimes described as miniature black panthers.",
+    "personality": "Bombays are affectionate, intelligent, playful, and social. Many enjoy human attention and companionship.",
+    "grooming": "Their short coat requires minimal grooming. Weekly brushing helps keep it shiny.",
+    "care": "Provide daily play, attention, balanced food, fresh water, and comfortable resting places.",
+    "health_considerations": "Bombays are included among breeds for which certain inherited conditions are monitored, including craniofacial defects, myotonia congenita, and gangliosidosis. These conditions are not expected in every Bombay cat.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "British_Shorthair": {
+    "origin": "The British Shorthair is an old British breed developed from domestic cats in Britain.",
+    "appearance": "British Shorthairs have a strong, round body, a broad face, round eyes, and a dense plush coat. Blue is a well-known coat color, but many other colors exist.",
+    "personality": "They are usually calm, independent, friendly, and easygoing. They often enjoy being near people without demanding constant attention.",
+    "grooming": "Their dense coat should be brushed weekly. More frequent brushing may be helpful during seasonal shedding.",
+    "care": "Monitor food portions and encourage daily activity because they can gain weight easily. Provide balanced food, fresh water, and regular veterinary care.",
+    "health_considerations": "Veterinary genetics references identify certain inherited conditions to monitor in British Shorthairs, including skeletal dysplasia and autoimmune lymphoproliferative syndrome. Responsible breeding and appropriate veterinary screening are important.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Egyptian_Mau": {
+    "origin": "The Egyptian Mau is a naturally spotted domestic cat breed. It is associated with Egypt and was developed as a modern breed through breeding programs.",
+    "appearance": "Egyptian Maus have a medium-sized athletic body, short spotted coats, large green eyes, and a distinctive M-shaped marking on the forehead.",
+    "personality": "They are active, intelligent, loyal, and alert. Many enjoy interactive play and forming close bonds with their families.",
+    "grooming": "Their short coat needs minimal grooming. Occasional brushing helps remove loose hair.",
+    "care": "Provide opportunities for climbing, running, and playing. They benefit from interactive toys, balanced nutrition, and fresh water.",
+    "health_considerations": "The current knowledge base does not include a verified breed-specific inherited health condition for Egyptian Maus. Like all cats, they need routine veterinary examinations and appropriate preventive care.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": []
+  },
+  "Maine_Coon": {
+    "origin": "The Maine Coon developed naturally in the northeastern United States, particularly in the state of Maine.",
+    "appearance": "Maine Coons are large cats with a long, thick coat, bushy tail, tufted ears, and strong bodies. They have large paws and a distinctive appearance.",
+    "personality": "They are generally friendly, intelligent, gentle, and playful. Many enjoy interacting with people and other pets.",
+    "grooming": "Their long coat should be brushed several times a week to reduce tangles and matting.",
+    "care": "Provide enough space, climbing opportunities, interactive toys, balanced food, and regular grooming. Their large size should be considered when selecting equipment.",
+    "health_considerations": "Maine Coons may have an increased risk of hypertrophic cardiomyopathy (HCM), a heart condition. Hip dysplasia, which affects the hip joints, has also been reported in this breed. They can also inherit spinal muscular atrophy (SMA), a genetic condition affecting motor neurons and muscles. Appropriate veterinary screening and responsible breeding can help manage these health risks.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": [
+      "MISSOURI_CAT_GENETICS",
+      "CORNELL_HCM",
+      "MAINE_COON_HIP_DYSPLASIA",
+      "UC_DAVIS_SMA"
+    ]
+  },
+  "Persian": {
+    "origin": "The Persian cat is an ancient long-haired breed historically associated with Persia, now known as Iran. The modern breed was further developed through selective breeding.",
+    "appearance": "Persians have a long, thick coat, a round face, short nose, large round eyes, and a compact body.",
+    "personality": "They are usually calm, gentle, quiet, and affectionate. Many prefer peaceful environments and relaxed activities.",
+    "grooming": "Their long coat requires daily brushing to prevent tangles and mats. Their eyes may also need regular cleaning.",
+    "care": "Keep their coat clean, maintain eye and facial hygiene, provide fresh water, and monitor their weight. A calm indoor environment is often suitable.",
+    "health_considerations": "Persians may inherit polycystic kidney disease (PKD), which causes cysts to develop in the kidneys. Certain inherited eye conditions have also been reported in this breed. Appropriate genetic testing and veterinary screening are useful.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": [
+      "CORNELL_PKD",
+      "MISSOURI_CAT_GENETICS"
+    ]
+  },
+  "Ragdoll": {
+    "origin": "The Ragdoll breed was developed in California, United States, during the 1960s.",
+    "appearance": "Ragdolls are large cats with semi-long silky coats, blue eyes, and color-point patterns. They may have color-point, mitted, or bicolor markings.",
+    "personality": "They are generally gentle, affectionate, relaxed, and social. Many enjoy companionship and interactive play.",
+    "grooming": "Brush their coat several times a week to prevent tangles and remove loose hair.",
+    "care": "Provide companionship, regular play, balanced nutrition, fresh water, and routine veterinary checkups.",
+    "health_considerations": "Ragdolls may inherit hypertrophic cardiomyopathy (HCM), a heart condition associated with a known genetic variant in this breed. Genetic testing and veterinary heart screening can help assess this risk.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Russian_Blue": {
+    "origin": "The Russian Blue is traditionally associated with the port of Arkhangelsk in northern Russia. The breed was later developed in Europe.",
+    "appearance": "Russian Blues have a short, dense blue-gray coat with silver-tipped hairs, bright green eyes, and a graceful muscular body.",
+    "personality": "They are often intelligent, gentle, quiet, and somewhat reserved around strangers. They can form strong bonds with their families.",
+    "grooming": "Their short double coat needs minimal grooming. Weekly brushing is usually sufficient.",
+    "care": "Provide a predictable environment, interactive toys, balanced food, fresh water, and regular exercise.",
+    "health_considerations": "A genetic condition associated with hypothyroidism has been identified in Russian Blues in veterinary genetics references. This does not mean every Russian Blue will develop the condition.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Siamese": {
+    "origin": "The Siamese cat originated in Thailand, formerly known as Siam. It is one of the oldest recognized Asian cat breeds.",
+    "appearance": "Siamese cats have a slender body, large ears, almond-shaped blue eyes, and a short coat with darker points on the face, ears, paws, and tail.",
+    "personality": "They are intelligent, vocal, social, and affectionate. They often enjoy attention and interactive activities.",
+    "grooming": "Their short coat requires minimal grooming. Weekly brushing helps remove loose hair.",
+    "care": "Provide daily interaction, mental stimulation, climbing spaces, balanced food, and fresh water. They generally benefit from companionship.",
+    "health_considerations": "Siamese cats may inherit certain conditions affecting vision, pyruvate kinase deficiency, and some metabolic or storage disorders. Appropriate genetic testing can help identify certain inherited risks.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  },
+  "Sphynx": {
+    "origin": "The modern Sphynx breed was developed in Canada during the 1960s from naturally occurring hairless cats.",
+    "appearance": "Sphynx cats are known for their hairless appearance, wrinkled skin, large ears, and muscular bodies. They may have a fine layer of peach-like fuzz.",
+    "personality": "They are generally energetic, affectionate, curious, and social. Many enjoy warmth and human companionship.",
+    "grooming": "Although they have little or no visible hair, their skin produces oils that can build up. Regular gentle bathing and skin cleaning may be necessary.",
+    "care": "Keep them warm, protect their skin from excessive sunlight, provide comfortable resting places, and maintain regular hygiene.",
+    "health_considerations": "Sphynx cats may inherit certain conditions, including spasticity, which affects muscle control, and cystinuria, a condition affecting the urinary system. These risks do not affect every cat.",
+    "source_ids": ["CFA_BREEDS"],
+    "health_source_ids": ["MISSOURI_CAT_GENETICS"]
+  }
+}

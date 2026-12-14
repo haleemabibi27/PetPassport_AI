@@ -4,10 +4,17 @@ import os
 import time
 from pathlib import Path
 from io import BytesIO
+from functools import lru_cache
 
 import numpy as np
-from PIL import Image
+from PIL import Image, UnidentifiedImageError
+
 from tensorflow.keras.models import load_model
+from tensorflow.keras.applications import MobileNetV2
+from tensorflow.keras.applications.mobilenet_v2 import (
+    preprocess_input,
+    decode_predictions
+)
 
 from fastapi import FastAPI, UploadFile, File
 from pydantic import BaseModel
@@ -28,6 +35,21 @@ IMAGE_SIZE = (224, 224)
 GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_TIMEOUT = 20
 MAX_ATTEMPTS = 2
+
+# Image validation configuration
+CAT_IMAGE_THRESHOLD = 0.10
+
+# ImageNet cat-related class IDs
+CAT_LABELS = {
+    "n02123045",  # Tabby
+    "n02123159",  # Tiger cat
+    "n02123394",  # Persian cat
+    "n02123597",  # Siamese cat
+    "n02124075",  # Egyptian cat
+    "n02121620",  # Domestic cat
+    "n02123394",  # Persian cat
+    "n02124075",  # Egyptian cat
+}
 
 
 # Load breed information
@@ -62,8 +84,55 @@ else:
     ]
 
 
-# Load trained model
+# Load trained breed classification model
 model = load_model(MODEL_FILE)
+
+
+# Load image validation model only when needed
+@lru_cache(maxsize=1)
+def get_image_validator():
+    return MobileNetV2(weights="imagenet")
+
+
+def is_cat_image(image):
+    """
+    Performs preliminary cat-image screening.
+    Returns True when the image has sufficient cat-related
+    ImageNet prediction confidence.
+    """
+
+    validator = get_image_validator()
+
+    validation_image = image.copy().convert("RGB")
+    validation_image = validation_image.resize((224, 224))
+
+    image_array = np.asarray(
+        validation_image,
+        dtype=np.float32
+    )
+
+    image_array = np.expand_dims(image_array, axis=0)
+    image_array = preprocess_input(image_array)
+
+    predictions = validator.predict(
+        image_array,
+        verbose=0
+    )
+
+    results = decode_predictions(
+        predictions,
+        top=1000
+    )[0]
+
+    cat_score = sum(
+        float(score)
+        for class_id, label, score in results
+        if class_id in CAT_LABELS
+    )
+
+    print("Cat validation score:", cat_score)
+
+    return cat_score >= CAT_IMAGE_THRESHOLD
 
 
 # Topic keywords
@@ -267,7 +336,6 @@ def ask_question(data: Question):
             "message": "Please enter a question."
         }
 
-    # Identify breed
     breed = identify_breed(question)
 
     if not breed:
@@ -277,7 +345,6 @@ def ask_question(data: Question):
             "message": "Please mention a supported cat breed."
         }
 
-    # Identify topics
     matched_topics = identify_topic(question)
 
     if not matched_topics:
@@ -292,7 +359,6 @@ def ask_question(data: Question):
 
     details = breeds[breed]
 
-    # Retrieve information
     context = {}
     all_sources = []
 
@@ -317,7 +383,6 @@ def ask_question(data: Question):
             "message": "No information is available for this topic."
         }
 
-    # Generate LLM response
     try:
 
         llm_answer = generate_llm_answer(
@@ -344,7 +409,6 @@ def ask_question(data: Question):
 
         print("Gemini API error:", error)
 
-        # Original retrieval-based fallback
         answers = []
 
         for field in matched_topics:
@@ -375,10 +439,28 @@ async def predict_breed(file: UploadFile = File(...)):
 
         image_bytes = await file.read()
 
+        if not image_bytes:
+            return {
+                "success": False,
+                "message": "The uploaded image is empty."
+            }
+
         image = Image.open(
             BytesIO(image_bytes)
         ).convert("RGB")
 
+        # STEP 1: Validate that the uploaded image is cat-related
+        if not is_cat_image(image):
+
+            return {
+                "success": False,
+                "message": (
+                    "Invalid image. Please upload a clear photo "
+                    "of a cat for breed classification."
+                )
+            }
+
+        # STEP 2: Resize image for breed classification
         image = image.resize(IMAGE_SIZE)
 
         image_array = np.asarray(
@@ -391,6 +473,7 @@ async def predict_breed(file: UploadFile = File(...)):
             axis=0
         )
 
+        # STEP 3: Predict cat breed
         predictions = model.predict(
             image_array,
             verbose=0
@@ -410,6 +493,13 @@ async def predict_breed(file: UploadFile = File(...)):
             "success": True,
             "breed": predicted_breed.replace("_", " "),
             "confidence": round(confidence, 2)
+        }
+
+    except UnidentifiedImageError:
+
+        return {
+            "success": False,
+            "message": "Invalid image file. Please upload a valid cat photo."
         }
 
     except Exception as error:
